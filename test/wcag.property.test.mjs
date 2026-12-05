@@ -1,4 +1,3 @@
-/* eslint-disable import-x/no-named-as-default-member -- fast-check documents its API as fc.* */
 import fc from 'fast-check';
 
 import assert from 'node:assert/strict';
